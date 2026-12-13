@@ -1,0 +1,3 @@
+@extends('layouts.app')
+@section('title', 'Tambah Tugas')
+@section('content')<div class="form-page"><a class="back-link" href="{{ route('tasks.index') }}">← Kembali ke dashboard</a><section class="panel form-panel"><div class="eyebrow">KEGIATAN BARU</div><h1>Tambah tugas</h1><p class="muted">Catat hal yang ingin kamu selesaikan.</p><form method="POST" action="{{ route('tasks.store') }}" class="form-stack">@csrf @include('tasks._form')<div class="form-buttons"><a class="btn btn-light" href="{{ route('tasks.index') }}">Batal</a><button class="btn btn-primary">Simpan tugas</button></div></form></section></div>@endsection
